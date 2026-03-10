@@ -10,6 +10,9 @@ Target MCU: `STM32F412ZGTX`
 - `drivers/Inc` and `drivers/Src`
 GPIO, SPI, I2C, USART and RCC helper drivers.
 
+- `bsp`
+Board support modules built on top of drivers (`lcd` for HD44780 16x2 and `ds1307` RTC over I2C).
+
 - `Src` and `Inc`
 Small examples / test mains for specific topics (LED, SPI transfer, IRQ flow, etc.).
 
